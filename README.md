@@ -1,5 +1,7 @@
 # ◉ PONG//SOLO — single-player Pong
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=pong)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 Keep the ball in the air. Every paddle hit is a point and makes the ball 7 % faster. No backend: the game runs entirely in the widget.
