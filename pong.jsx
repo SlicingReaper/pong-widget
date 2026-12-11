@@ -1,5 +1,5 @@
 // PONG//SOLO — single-player Pong for Übersicht, same 230 × 314 panel as NOTE//PAD and TETRIS//GRID
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/pong-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/pong-widget).
 // No backend: the game runs entirely in the widget. Scores: ~/Library/Application Support/STUDYTERM/pong-scores
 //   (one line: "<previous> <best> <games>").
 //
